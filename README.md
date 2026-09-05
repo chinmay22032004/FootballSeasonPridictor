@@ -1,7 +1,5 @@
 # 🏆 Football League Season Predictor
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://football-season-predictor.streamlit.app/)
-
 A **Streamlit web app** that predicts the final standings of major European football leagues using machine learning on historical season data.  
 
 ---
